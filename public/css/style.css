@@ -1,0 +1,28 @@
+.nav-link:hover {
+    background-color:#BDDBF4; /*BDC8F8*/
+}
+
+.nav-link:focus {
+    background-color:#BDDBF4;
+}
+
+.nav-link-active {
+    background-color:#BDDBF4;
+}
+
+
+.no-hover {
+    pointer-events: none;
+}
+
+.dropdown-toggle::after {
+    content: none;
+}
+
+.text-blue {
+    color: #0A2942;
+}
+
+.backg-nav-bar {
+    background-color: #F8F9FA;
+}
